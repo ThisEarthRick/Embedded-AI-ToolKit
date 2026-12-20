@@ -1,0 +1,41 @@
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Assistant data
+.freebuff/
+
+# Build artifacts
+backend/target/
+target/
+build/
+sdkconfig
+sdkconfig.old
+
+# Frontend build artifacts and dependencies
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime data
+data/
+*.db
+*.db-shm
+*.db-wal
+simulator/.state/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

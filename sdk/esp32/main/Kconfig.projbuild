@@ -1,0 +1,42 @@
+menu "Embedded AI Toolkit Example"
+
+    config EAI_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+        help
+            SSID of the local Wi-Fi network.
+
+    config EAI_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Password of the local Wi-Fi network. Empty for open networks.
+
+    config EAI_MQTT_URI
+        string "MQTT broker URI"
+        default "mqtt://192.168.1.10:1883"
+        help
+            Broker URI, for example mqtt://192.168.1.10:1883.
+
+    config EAI_DEVICE_ID
+        string "Device ID"
+        default "esp32-001"
+        help
+            Must be registered in the platform. Used as MQTT client ID and username.
+
+    config EAI_MQTT_PASSWORD
+        string "Device token (MQTT password)"
+        default ""
+        help
+            Credential returned once by POST /api/v1/devices. Never commit it.
+
+    config EAI_FIRMWARE_VERSION
+        string "Firmware version"
+        default "0.1.0"
+
+    config EAI_TELEMETRY_INTERVAL_MS
+        int "Telemetry interval (ms)"
+        default 2000
+        range 100 60000
+
+endmenu
